@@ -1,0 +1,28 @@
+{
+  "version": "role-conditioned-best-mae-0p0373",
+  "method": "role-conditioned S3OD with SigLIP2 role vectors, role-specific mask heads, frozen DINO encoder except the last block, and 768px letterbox inputs",
+  "dataset": {
+    "train_images": 36,
+    "validation_images": 7,
+    "validation_role_instances": 28,
+    "validation_keys": ["Q0003", "Q0048", "Q0137", "Q0405", "Q0443", "Q0737", "Q0785"]
+  },
+  "validation_protocol": "Independent evaluation with the same 768px preprocessing and role-conditioned forward pass; no validation calibration",
+  "metrics": {
+    "MAE": 0.03732442327392554,
+    "Dice": 0.5697848306258114,
+    "IoU": 0.4772488805652767,
+    "Sm": 0.7134185869778905
+  },
+  "per_role_mae": {
+    "R0": 0.0279751807185156,
+    "R1": 0.018041271400371834,
+    "R2": 0.06671293106462274,
+    "R3": 0.03656830991219197
+  },
+  "checkpoint": {
+    "local_path": "/home/twt/PycharmProjects/underwater-role-sod/artifacts/role_cond_roleheads_768/best_role_conditioned.pth",
+    "sha256": "13f5581132aefd79a8feb51a1587e1a88277f7dc7a885e25deecc5a796c6d3cc",
+    "excluded_from_git": true
+  }
+}
