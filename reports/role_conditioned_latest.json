@@ -1,0 +1,34 @@
+{
+  "version": "role-conditioned-latest",
+  "code_status": "latest local implementation before push",
+  "latest_features": [
+    "SigLIP2 text role vectors",
+    "role-specific mask heads",
+    "optional DPT decoder unfreezing",
+    "optional last-N DINOv3 block unfreezing",
+    "role-weighted BCE, Dice, L1 and MSE losses",
+    "sample-weighted weak-supervision support",
+    "per-role error and calibration analysis",
+    "R2-only fine-tuning support",
+    "640px and 768px input support"
+  ],
+  "best_independent_result_available_in_this_worktree": {
+    "MAE": 0.03732442327392554,
+    "Dice": 0.5697848306258114,
+    "IoU": 0.4772488805652767,
+    "Sm": 0.7134185869778905,
+    "validation_images": 7,
+    "validation_role_instances": 28,
+    "configuration": "768px role-specific heads, decoder and final DINOv3 block unfrozen"
+  },
+  "latest_weak_supervision_attempt": {
+    "train_images": 117,
+    "validation_images": 7,
+    "MAE": 0.037390050877417834,
+    "result": "did not improve the best 768px role-specific-head checkpoint"
+  },
+  "checkpoint": {
+    "local_path": "/home/twt/PycharmProjects/underwater-role-sod/artifacts/role_cond_roleheads_768/best_role_conditioned.pth",
+    "excluded_from_git": true
+  }
+}
